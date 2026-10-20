@@ -2,5 +2,5 @@ Welcome to the lambda_BBB-events wiki!
 
 Quick Links:
 - [Scrum Board](https://github.com/orgs/CMPUT301F26-lambdaBBB/projects/1)
-- [UI Mockups (in .png)], [UI Mockups (in Figma)]
+- [UI Mockups](https://drive.google.com/file/d/1R_YKaJNJ76ZdV75trIDf5soxKC55z0Dt/view?usp=sharing), [UI Mockups (in Figma)]
 - [CRC Cards](https://github.com/CMPUT301F26-lambdaBBB/lambda_BBB-events/wiki/CRC-Cards)
