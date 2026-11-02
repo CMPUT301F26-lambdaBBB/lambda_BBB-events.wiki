@@ -1,4 +1,3 @@
-# Storyboard and UI Mockups
 ## Storyboard
 <img width=100% height=100% alt="lambda-events-storyboard" src="https://github.com/user-attachments/assets/0a89e3a5-5e74-4897-984c-818f862f81ab" />
 
