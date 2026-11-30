@@ -1,7 +1,7 @@
 ## Storyboard
 Download as a PNG or view the original design in Figma using the links below.
 
-<img width="1920" height="1080" alt="Storyboard" src="https://github.com/user-attachments/assets/02d77b30-aca1-4ede-9b60-9c5be4b2176a"/>
+<img width="1920" height="1000" alt="Storyboard" src="https://github.com/user-attachments/assets/02d77b30-aca1-4ede-9b60-9c5be4b2176a"/>
 
 - [Download Storyboard](https://github.com/CMPUT301F26-lambdaBBB/lambda_BBB-events/blob/main/doc/images/Storyboard.png?)
 - [Figma Link](https://www.figma.com/board/sanrFYpanrXqTdQ19rWBiS/Storyboarding-CMPUT301?t=Q1RZKhCGkdMPj0ls-1)
