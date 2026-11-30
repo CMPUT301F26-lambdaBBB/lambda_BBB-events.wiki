@@ -1,4 +1,4 @@
-<img width="100%" alt="purojekuto_paato_surii drawio (4)" src="https://github.com/user-attachments/assets/350a1cd6-2390-4d0a-9b92-d81e222c0547">
+<img width="100%" alt="CMPUT301ProjectPart4UML drawio" src="https://github.com/user-attachments/assets/e335854e-e0f1-4012-9d10-482ca7576f1c" />
 
 [Download UML diagram (.png)](https://github.com/CMPUT301F26-lambdaBBB/lambda_BBB-events/blob/main/doc/images/lambda-events-uml_diagram.drawio.png?raw=true)
 
