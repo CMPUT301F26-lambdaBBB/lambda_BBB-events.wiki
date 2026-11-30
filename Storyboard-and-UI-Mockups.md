@@ -10,9 +10,9 @@ Download as a PNG or view the original design in Figma using the links below.
 ## UI Mockup with Description
 Download as a PNG or view the original design in Figma using the links below.
 
-<img width="100%" alt="lambda-events-ui-mockup-user-half1" src="https://github.com/user-attachments/assets/19c7efbe-edfb-4485-a07c-467ce5882e48" />
-<img width="100%" alt="lambda-events-ui-mockup-half2" src="https://github.com/user-attachments/assets/a221c538-539a-4ac1-b5ee-5c8f57fa1587" />
-<img width="100%" alt="lambda-events-ui-mockup-admin" src="https://github.com/user-attachments/assets/08a64b6c-c643-4222-b8b5-4feee6be402e" />
+<img width="100%" alt="lambda-events-ui-mockup_half_1" src="https://github.com/user-attachments/assets/923dcf00-8277-4058-bce7-e68b00ec6d10" />
+<img width="100%" alt="lambda-events-ui-mockup_half_2" src="https://github.com/user-attachments/assets/f693fd85-4f86-4c38-af4f-14aceed849ab" />
+<img width="100%" alt="lambda-events-ui-mockup_admin" src="https://github.com/user-attachments/assets/fbe7e213-165d-4404-8caf-d67dc9ad9a0f" />
 
 - [Download UI Mockups — 1](https://github.com/CMPUT301F26-lambdaBBB/lambda_BBB-events/blob/main/doc/images/lambda-events-ui-mockup_1.png?raw=true)
 - [Download UI Mockups — 2 (Admin)](https://github.com/CMPUT301F26-lambdaBBB/lambda_BBB-events/blob/main/doc/images/lambda-events-ui-mockup_2.png?raw=true)
