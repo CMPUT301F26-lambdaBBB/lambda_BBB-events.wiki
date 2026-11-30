@@ -1,9 +1,9 @@
 ## Storyboard
 Download as a PNG or view the original design in Figma using the links below.
 
-<img width=100% alt="lambda-events-storyboard" src="https://github.com/user-attachments/assets/0a89e3a5-5e74-4897-984c-818f862f81ab" />
+<img width="1920" height="1080" alt="Storyboard" src="https://github.com/user-attachments/assets/02d77b30-aca1-4ede-9b60-9c5be4b2176a"/>
 
-- [Download Storyboard](https://github.com/CMPUT301F26-lambdaBBB/lambda_BBB-events/blob/main/doc/images/lambda-events-storyboard_dark.png?raw=true)
+- [Download Storyboard](https://github.com/CMPUT301F26-lambdaBBB/lambda_BBB-events/blob/main/doc/images/Storyboard.png?)
 - [Figma Link](https://www.figma.com/board/sanrFYpanrXqTdQ19rWBiS/Storyboarding-CMPUT301?t=Q1RZKhCGkdMPj0ls-1)
 ***
 
